@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="100" viewBox="0 0 360 100" fill="none">
+<defs><linearGradient id="g" x1="8" y1="8" x2="86" y2="88" gradientUnits="userSpaceOnUse"><stop stop-color="#75D7FF"/><stop offset=".48" stop-color="#3978FF"/><stop offset="1" stop-color="#2450C8"/></linearGradient><linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A5E7FF"/><stop offset="1" stop-color="#3978FF"/></linearGradient></defs>
+<rect x="5" y="7" width="86" height="86" rx="25" fill="#101D34" stroke="#4A8DFF" stroke-opacity=".45"/>
+<path d="M27 69V31L69 69V31" stroke="url(#g)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="73" cy="72" r="5" fill="#8DDEFF"/>
+<text x="111" y="68" fill="#F1F6FF" font-family="Arial, Helvetica, sans-serif" font-size="51" font-weight="700" letter-spacing="-2">NEPO</text>
+<circle cx="278" cy="60" r="5.5" fill="url(#glow)"/>
+<text x="112" y="86" fill="#8FA8CC" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="600" letter-spacing="4">ARTIFICIAL INTELLIGENCE</text>
+</svg>
